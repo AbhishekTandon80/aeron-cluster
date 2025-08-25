@@ -1,0 +1,8 @@
+version: '3.8'
+services:
+  spring-app:
+    image: spring-service:1.0
+    environment:
+      - NODE_ID=1
+    ports:
+      - "8080:8080"

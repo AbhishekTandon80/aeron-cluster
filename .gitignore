@@ -1,0 +1,28 @@
+target
+GTAGS
+GRTAGS
+GPATH
+prop
+out/
+classes/
+bin/
+
+node0
+node1
+node2
+
+# OS X
+.DS_Store
+
+# eclipse
+.project
+.classpath
+.settings
+
+# intellij
+*.iml
+*.ipr
+*.iws
+.idea/
+
+slflog
